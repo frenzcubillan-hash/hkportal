@@ -2,7 +2,7 @@
 
 A web-based attendance and duty scheduling system designed to manage student workforce activities, QR code attendance tracking, instructor supervision, scheduling, and communication between administrators, instructors, and students. The system streamlines attendance monitoring and duty assignment management within an educational institution.
 
-###📌 Technologies Used
+### 📌 Technologies Used
 Languages
 PHP
 SQL
@@ -23,66 +23,66 @@ MySQL Workbench
 XAMPP
 Apache
 
-###✨ Features
+### ✨ Features
 👤 User Management
 Student account registration
 Instructor account management
 Administrator access control
 Role-based authentication
-###📅 Duty Scheduling
+### 📅 Duty Scheduling
 Student duty assignment
 Schedule management
 Semester date tracking
 Duty day monitoring
-###📲 QR Code Attendance
+### 📲 QR Code Attendance
 Unique QR code generation
 QR-based attendance recording
 Attendance verification
 Student attendance history
-###📋 Attendance Monitoring
+### 📋 Attendance Monitoring
 Daily attendance logging
 Attendance reports
 Schedule-based attendance validation
 Student workforce attendance tracking
-###💬 Internal Messaging
+### 💬 Internal Messaging
 Student-to-student messaging
 Communication records
 Message history storage
-###🖼️ Profile Management
+### 🖼️ Profile Management
 Profile picture uploads
 User information management
 Account customization
-###🏫 Administrative Tools
+### 🏫 Administrative Tools
 Student monitoring dashboard
 Attendance management
 User administration
 Schedule supervision
-###🚀 Project Highlights / What I Learned
-##🗄️ Database Design
+### 🚀 Project Highlights / What I Learned
+## 🗄️ Database Design
 
 Designed and managed relational database structures involving users, attendance records, schedules, QR codes, messaging systems, and administrative accounts.
 
-###🔐 Authentication Systems
+### 🔐 Authentication Systems
 
 Implemented role-based login systems for students, instructors, and administrators with session management.
 
-###📱 QR Code Integration
+### 📱 QR Code Integration
 
 Learned how QR codes can be used to automate attendance tracking and improve monitoring efficiency.
 
-###🌐 Full-Stack Web Development
+### 🌐 Full-Stack Web Development
 
 Developed both frontend and backend components using PHP, MySQL, JavaScript, HTML, and CSS.
 
-###📊 Data Management
+### 📊 Data Management
 
 Worked with complex database relationships, foreign keys, CRUD operations, and data validation.
 
-###🧩 System Integration
+### 🧩 System Integration
 
 Integrated scheduling, attendance, messaging, and user management into a single unified platform.
 
-###🛠️ Debugging & Migration
+### 🛠️ Debugging & Migration
 
 Learned how to troubleshoot database compatibility issues when migrating from MariaDB to MySQL and configure PHP environments outside of XAMPP.
 
